@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T12:23:34.639348+00:00",
+  "updated_at": "2026-12-31T13:23:40.631462+00:00",
   "kid": "4902",
   "tag": "FMA",
   "alliance": {
     "name": "FamilyACADEMY",
     "abbr": "FMA",
     "kid": 4902,
-    "count": 67
+    "count": 68
   },
-  "member_count": 67,
+  "member_count": 68,
   "members": [
     {
       "uid": 232302215,
@@ -50,7 +50,7 @@
       "uid": 232414128,
       "chief_id": 928393582,
       "nick_name": "OGTANKER",
-      "power": 5402737,
+      "power": 5421416,
       "furnace_level": 18,
       "alliance_rank": 4,
       "alliance_rank_label": "R4"
@@ -110,20 +110,20 @@
       "alliance_rank_label": "R4"
     },
     {
+      "uid": 232341410,
+      "chief_id": 927409405,
+      "nick_name": "lord927409405",
+      "power": 3334224,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
       "uid": 232318547,
       "chief_id": 930194331,
       "nick_name": "Dyluisa",
       "power": 3329233,
       "furnace_level": 17,
-      "alliance_rank": 3,
-      "alliance_rank_label": "R3"
-    },
-    {
-      "uid": 232341410,
-      "chief_id": 927409405,
-      "nick_name": "lord927409405",
-      "power": 3325224,
-      "furnace_level": 16,
       "alliance_rank": 3,
       "alliance_rank_label": "R3"
     },
@@ -221,7 +221,7 @@
       "uid": 232375265,
       "chief_id": 929474318,
       "nick_name": "lord929474318",
-      "power": 2720655,
+      "power": 2721463,
       "furnace_level": 16,
       "alliance_rank": 3,
       "alliance_rank_label": "R3"
@@ -259,6 +259,15 @@
       "nick_name": "lord929278679",
       "power": 2626196,
       "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232445247,
+      "chief_id": 930835284,
+      "nick_name": "lord930835284",
+      "power": 2619925,
+      "furnace_level": 17,
       "alliance_rank": 1,
       "alliance_rank_label": "R1"
     },
@@ -437,8 +446,17 @@
       "uid": 232839018,
       "chief_id": 931382108,
       "nick_name": "PiG29",
-      "power": 1617458,
+      "power": 1623198,
       "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232355571,
+      "chief_id": 930588123,
+      "nick_name": "lord930588123",
+      "power": 1552220,
+      "furnace_level": 15,
       "alliance_rank": 3,
       "alliance_rank_label": "R3"
     },
@@ -452,11 +470,11 @@
       "alliance_rank_label": "R1"
     },
     {
-      "uid": 232355571,
-      "chief_id": 930588123,
-      "nick_name": "lord930588123",
-      "power": 1545906,
-      "furnace_level": 15,
+      "uid": 232362198,
+      "chief_id": 928884289,
+      "nick_name": "lord928884289",
+      "power": 1498013,
+      "furnace_level": 13,
       "alliance_rank": 3,
       "alliance_rank_label": "R3"
     },
@@ -483,15 +501,6 @@
       "chief_id": 930621519,
       "nick_name": "lord930621519",
       "power": 1488740,
-      "furnace_level": 13,
-      "alliance_rank": 3,
-      "alliance_rank_label": "R3"
-    },
-    {
-      "uid": 232362198,
-      "chief_id": 928884289,
-      "nick_name": "lord928884289",
-      "power": 1474163,
       "furnace_level": 13,
       "alliance_rank": 3,
       "alliance_rank_label": "R3"
@@ -533,20 +542,20 @@
       "alliance_rank_label": "R3"
     },
     {
+      "uid": 232409428,
+      "chief_id": 928557351,
+      "nick_name": "Apatzmic",
+      "power": 1290358,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
       "uid": 233533236,
       "chief_id": 932851133,
       "nick_name": "N901",
       "power": 1289337,
       "furnace_level": 14,
-      "alliance_rank": 1,
-      "alliance_rank_label": "R1"
-    },
-    {
-      "uid": 232409428,
-      "chief_id": 928557351,
-      "nick_name": "Apatzmic",
-      "power": 1286618,
-      "furnace_level": 12,
       "alliance_rank": 1,
       "alliance_rank_label": "R1"
     },
