@@ -1,0 +1,119 @@
+{
+  "survey_id": "availability-2026-12",
+  "title": "Encuesta 28–29 dic 2026",
+  "timezone": "UTC",
+  "slots": [
+    "00–04",
+    "04–08",
+    "08–12",
+    "12–16",
+    "16–20",
+    "20–23:59"
+  ],
+  "updated_at": "2026-12-31T13:23:40.631462+00:00",
+  "responses": [
+    {
+      "uid": "232328338",
+      "availability": [
+        0
+      ]
+    },
+    {
+      "uid": "233904655",
+      "availability": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "uid": "232446089",
+      "availability": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "uid": "232302215",
+      "availability": [
+        2
+      ]
+    },
+    {
+      "uid": "232290274",
+      "availability": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "uid": "232335771",
+      "availability": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "uid": "232388071",
+      "availability": [
+        2
+      ]
+    },
+    {
+      "uid": "233375523",
+      "availability": [
+        2
+      ]
+    },
+    {
+      "uid": "232392917",
+      "availability": [
+        3
+      ]
+    },
+    {
+      "uid": "232414128",
+      "availability": [
+        3,
+        5
+      ]
+    },
+    {
+      "uid": "232415776",
+      "availability": [
+        3,
+        4
+      ]
+    },
+    {
+      "uid": "232316105",
+      "availability": [
+        3
+      ]
+    },
+    {
+      "uid": "232389493",
+      "availability": [
+        4
+      ]
+    },
+    {
+      "uid": "232428015",
+      "availability": [
+        4
+      ]
+    },
+    {
+      "uid": "232327840",
+      "availability": [
+        5
+      ]
+    }
+  ]
+}
