@@ -1,0 +1,617 @@
+{
+  "updated_at": "2026-12-31T12:23:34.639348+00:00",
+  "kid": "4902",
+  "tag": "FMA",
+  "alliance": {
+    "name": "FamilyACADEMY",
+    "abbr": "FMA",
+    "kid": 4902,
+    "count": 67
+  },
+  "member_count": 67,
+  "members": [
+    {
+      "uid": 232302215,
+      "chief_id": 929899162,
+      "nick_name": "John",
+      "power": 7805104,
+      "furnace_level": 20,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232290274,
+      "chief_id": 927441375,
+      "nick_name": "Sir Acero",
+      "power": 6349855,
+      "furnace_level": 17,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232379939,
+      "chief_id": 929245018,
+      "nick_name": "RIO11",
+      "power": 5542377,
+      "furnace_level": 19,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232403232,
+      "chief_id": 927082695,
+      "nick_name": "Hamada",
+      "power": 5487229,
+      "furnace_level": 18,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232414128,
+      "chief_id": 928393582,
+      "nick_name": "OGTANKER",
+      "power": 5402737,
+      "furnace_level": 18,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232327840,
+      "chief_id": 927343656,
+      "nick_name": "talip5484",
+      "power": 5381681,
+      "furnace_level": 19,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232392917,
+      "chief_id": 930916385,
+      "nick_name": "Renad",
+      "power": 5159817,
+      "furnace_level": 18,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232335984,
+      "chief_id": 928162984,
+      "nick_name": "Alpha_CG",
+      "power": 4615579,
+      "furnace_level": 19,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232335771,
+      "chief_id": 930440356,
+      "nick_name": "Flash",
+      "power": 4325551,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232415776,
+      "chief_id": 927082889,
+      "nick_name": "FTLTodo",
+      "power": 4133113,
+      "furnace_level": 18,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232446089,
+      "chief_id": 929327969,
+      "nick_name": "WalterSL",
+      "power": 3694427,
+      "furnace_level": 19,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232318547,
+      "chief_id": 930194331,
+      "nick_name": "Dyluisa",
+      "power": 3329233,
+      "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232341410,
+      "chief_id": 927409405,
+      "nick_name": "lord927409405",
+      "power": 3325224,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232379205,
+      "chief_id": 929605455,
+      "nick_name": "Danii",
+      "power": 3321633,
+      "furnace_level": 17,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232388071,
+      "chief_id": 930064340,
+      "nick_name": "Berryton",
+      "power": 3281645,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232436316,
+      "chief_id": 928574153,
+      "nick_name": "Nick_246",
+      "power": 3279600,
+      "furnace_level": 18,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232381181,
+      "chief_id": 931063656,
+      "nick_name": "MermaidVampir",
+      "power": 3185562,
+      "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232415163,
+      "chief_id": 930572668,
+      "nick_name": "Sátyâjìt",
+      "power": 3180555,
+      "furnace_level": 15,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 233337412,
+      "chief_id": 931701194,
+      "nick_name": "VampireQueenfarm",
+      "power": 3174746,
+      "furnace_level": 18,
+      "alliance_rank": 5,
+      "alliance_rank_label": "Leader"
+    },
+    {
+      "uid": 232331795,
+      "chief_id": 930161769,
+      "nick_name": "lord930161769",
+      "power": 3140811,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232321705,
+      "chief_id": 929457096,
+      "nick_name": "Loki",
+      "power": 3090082,
+      "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232442838,
+      "chief_id": 928885550,
+      "nick_name": "lord928885550",
+      "power": 2956374,
+      "furnace_level": 16,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232440032,
+      "chief_id": 927378179,
+      "nick_name": "Изабелла",
+      "power": 2860318,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232375265,
+      "chief_id": 929474318,
+      "nick_name": "lord929474318",
+      "power": 2720655,
+      "furnace_level": 16,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232423511,
+      "chief_id": 930720259,
+      "nick_name": "KingChief",
+      "power": 2708088,
+      "furnace_level": 16,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232416964,
+      "chief_id": 927771033,
+      "nick_name": "lord927771033",
+      "power": 2668195,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232444344,
+      "chief_id": 928410438,
+      "nick_name": "Ksonsins",
+      "power": 2640404,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232437091,
+      "chief_id": 929278679,
+      "nick_name": "lord929278679",
+      "power": 2626196,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232316105,
+      "chief_id": 929358706,
+      "nick_name": "lord929358706",
+      "power": 2536287,
+      "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232350063,
+      "chief_id": 929817990,
+      "nick_name": "Lefty3226",
+      "power": 2469692,
+      "furnace_level": 17,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232438440,
+      "chief_id": 927361770,
+      "nick_name": "Ердос",
+      "power": 2418221,
+      "furnace_level": 19,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232417416,
+      "chief_id": 927230370,
+      "nick_name": "Daisy",
+      "power": 2380024,
+      "furnace_level": 16,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232333782,
+      "chief_id": 928883847,
+      "nick_name": "ImScoot",
+      "power": 2272639,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232320564,
+      "chief_id": 928654266,
+      "nick_name": "lord928654266",
+      "power": 2257272,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232316455,
+      "chief_id": 929768313,
+      "nick_name": "lord929768313",
+      "power": 2242591,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232389493,
+      "chief_id": 930785260,
+      "nick_name": "lord930785260",
+      "power": 2217841,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 233316060,
+      "chief_id": 933027963,
+      "nick_name": "Farm TYP",
+      "power": 2204615,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232422171,
+      "chief_id": 930179565,
+      "nick_name": "lord930179565",
+      "power": 2141788,
+      "furnace_level": 16,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232427598,
+      "chief_id": 927590977,
+      "nick_name": "Bambino702",
+      "power": 2033528,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232312164,
+      "chief_id": 927638324,
+      "nick_name": "Amanokal",
+      "power": 2004555,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232429379,
+      "chief_id": 929147486,
+      "nick_name": "lord929147486",
+      "power": 1970953,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 234641142,
+      "chief_id": 937406810,
+      "nick_name": "Luffy",
+      "power": 1947679,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232384354,
+      "chief_id": 927180701,
+      "nick_name": "Fribihippi",
+      "power": 1819479,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232387288,
+      "chief_id": 928311242,
+      "nick_name": "N O U R A H",
+      "power": 1741787,
+      "furnace_level": 14,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 233904655,
+      "chief_id": 938034283,
+      "nick_name": "Wolf",
+      "power": 1724745,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232294563,
+      "chief_id": 929505827,
+      "nick_name": "Winterflower",
+      "power": 1663936,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 233375523,
+      "chief_id": 933438493,
+      "nick_name": "DreamzFarm",
+      "power": 1633216,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232839018,
+      "chief_id": 931382108,
+      "nick_name": "PiG29",
+      "power": 1617458,
+      "furnace_level": 17,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232327553,
+      "chief_id": 929309734,
+      "nick_name": "Salvador chato",
+      "power": 1546632,
+      "furnace_level": 11,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232355571,
+      "chief_id": 930588123,
+      "nick_name": "lord930588123",
+      "power": 1545906,
+      "furnace_level": 15,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 233403368,
+      "chief_id": 931587535,
+      "nick_name": "Makabr0",
+      "power": 1495298,
+      "furnace_level": 15,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232405476,
+      "chief_id": 927901927,
+      "nick_name": "lord927901927",
+      "power": 1489536,
+      "furnace_level": 15,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232395541,
+      "chief_id": 930621519,
+      "nick_name": "lord930621519",
+      "power": 1488740,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232362198,
+      "chief_id": 928884289,
+      "nick_name": "lord928884289",
+      "power": 1474163,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 232328338,
+      "chief_id": 928326707,
+      "nick_name": "lord928326707",
+      "power": 1468672,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232434235,
+      "chief_id": 930310824,
+      "nick_name": "lord930310824",
+      "power": 1444604,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232325225,
+      "chief_id": 929227776,
+      "nick_name": "Psy",
+      "power": 1399485,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232428015,
+      "chief_id": 930081350,
+      "nick_name": "lord930081350",
+      "power": 1379620,
+      "furnace_level": 13,
+      "alliance_rank": 3,
+      "alliance_rank_label": "R3"
+    },
+    {
+      "uid": 233533236,
+      "chief_id": 932851133,
+      "nick_name": "N901",
+      "power": 1289337,
+      "furnace_level": 14,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232409428,
+      "chief_id": 928557351,
+      "nick_name": "Apatzmic",
+      "power": 1286618,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232329543,
+      "chief_id": 929670212,
+      "nick_name": "Pelikan22",
+      "power": 1284848,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232399348,
+      "chief_id": 928950404,
+      "nick_name": "lord928950404",
+      "power": 1207223,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232450420,
+      "chief_id": 928689061,
+      "nick_name": "Selin",
+      "power": 1203797,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 233350231,
+      "chief_id": 934912656,
+      "nick_name": "litlle̸ᏉᎥᏝᏝᏋ",
+      "power": 1157939,
+      "furnace_level": 14,
+      "alliance_rank": 4,
+      "alliance_rank_label": "R4"
+    },
+    {
+      "uid": 232440567,
+      "chief_id": 931113738,
+      "nick_name": "lord931113738",
+      "power": 1134349,
+      "furnace_level": 12,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232352711,
+      "chief_id": 929932717,
+      "nick_name": "OswaldoR27",
+      "power": 1103145,
+      "furnace_level": 9,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    },
+    {
+      "uid": 232379763,
+      "chief_id": 930326356,
+      "nick_name": "lord930326356",
+      "power": 1099108,
+      "furnace_level": 13,
+      "alliance_rank": 1,
+      "alliance_rank_label": "R1"
+    }
+  ]
+}
